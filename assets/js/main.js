@@ -15,7 +15,7 @@ async function insertToSupabase(table, data) {
                 "Content-Type": "application/json",
                 "apikey": SUPABASE_ANON_KEY,
                 "Authorization": `Bearer ${SUPABASE_ANON_KEY}`,
-                "Prefer": "return=representation"
+                "Prefer": "return=minimal"
             },
             body: JSON.stringify(data)
         });
