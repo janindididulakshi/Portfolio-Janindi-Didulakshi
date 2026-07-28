@@ -1,8 +1,8 @@
 // ==================================================
 // SUPABASE CONFIG
 // ==================================================
-const SUPABASE_URL = "https://lcyfhqltbbewoyhotgzr.supabase.co"; 
-const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxjeWZocWx0YmJld295aG90Z3pyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODUxOTUzMDAsImV4cCI6MjEwMDc3MTMwMH0.qdlibAMbDc4MtSsMNqauqz82ZrsmibHkkhkLghrPOkI";
+const SUPABASE_URL = "https://iypadeozvxwqsbcmrbnw.supabase.co"; 
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml5cGFkZW96dnh3cXNiY21yYm53Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODUyNDE4MDksImV4cCI6MjEwMDgxNzgwOX0.LROVmcgILVtZZU-IBrk-XPd17hA3cWXGw0FE19kIPyM";
 
 // ==================================================
 // SUPABASE INSERT FUNCTION (FULLY FIXED + DEBUG)
