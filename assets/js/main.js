@@ -20,12 +20,13 @@ async function insertToSupabase(table, data) {
             body: JSON.stringify(data)
         });
 
-        const result = await response.json();
+        const text = await response.text();
+        const result = text ? JSON.parse(text) : null;
 
         console.log("📌 Supabase Response:", result);
 
         if (!response.ok) {
-            throw new Error(result.message || "Supabase insert failed");
+            throw new Error((result && result.message) || "Supabase insert failed");
         }
 
         return result;
