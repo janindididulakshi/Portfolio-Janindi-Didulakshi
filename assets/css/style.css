@@ -313,7 +313,7 @@ section {
 }
 
 /* Responsive: collapse links on small screens */
-@media (max-width: 980px) {
+@media (max-width: 768px) {
     .nav-pill .nav-links { 
         position: fixed;
         top: 80px;
